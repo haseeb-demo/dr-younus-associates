@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{An as e,Ft as t,Lt as n,P as r,Rt as i,Xt as a,an as o,d as s,un as c}from"#entry";import{t as l}from"./CES-jfgO.js";var u={__name:`UIcon`,props:{name:{type:null,required:!0},mode:{type:String,required:!1},size:{type:[String,Number],required:!1},customize:{type:[Function,Boolean,null],required:!1}},setup(u){let d=u,f=r(t(()=>({mode:d.mode,size:d.size,customize:d.customize})));return(t,r)=>typeof u.name==`string`?(o(),n(e(l),a({key:0,name:u.name},e(f)),null,16,[`name`])):e(s)(u.name)?i(``,!0):(o(),n(c(u.name),{key:1}))}};export{u as t};
